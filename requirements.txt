@@ -1,0 +1,4 @@
+aiosqlite==0.22.1
+greenlet==3.5.4
+SQLAlchemy==2.0.51
+typing_extensions==4.16.0
